@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2b">
+  <meta name="description" content="24/7 First Response Roadside Recovery LLC provides towing and roadside assistance in Northwest Indiana. Call for help.">
+  <title>24/7 First Response Roadside Recovery LLC | Hammond, IN</title>
+  <style>
+    :root{--navy:#101b2b;--navy2:#17283d;--gold:#f5b52e;--cream:#f6f7f9;--ink:#172333;--muted:#657386;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .top{background:var(--gold);color:#171717;text-align:center;padding:9px 16px;font-weight:800;font-size:13px;letter-spacing:.08em}
+    header{background:var(--navy);color:white;position:relative}
+    .nav{max-width:1120px;margin:auto;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;line-height:1.15}
+    .mark{width:46px;height:46px;border-radius:12px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:23px}
+    .brand small{display:block;color:#c6d0dc;font-size:11px;letter-spacing:.13em;margin-top:5px}
+    .navlinks{display:flex;gap:22px;align-items:center;font-size:14px;font-weight:700}
+    .navlinks a:hover{color:var(--gold)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#111827;padding:13px 20px;border-radius:8px;font-weight:900;border:0}
+    .btn:hover{filter:brightness(1.06)}
+    .hero{background:linear-gradient(115deg,rgba(16,27,43,.98),rgba(23,40,61,.92));color:white;overflow:hidden}
+    .hero-inner{max-width:1120px;margin:auto;padding:76px 24px 82px;display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:center}
+    .eyebrow{color:var(--gold);font-weight:900;letter-spacing:.16em;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(38px,6vw,64px);line-height:1.04;letter-spacing:-.04em;margin:16px 0}
+    .hero p{font-size:18px;color:#d5deea;max-width:600px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .btn.secondary{background:transparent;color:white;border:1px solid #718096}
+    .visual{min-height:300px;border:1px solid rgba(255,255,255,.15);border-radius:22px;background:linear-gradient(145deg,#243a53,#132237);display:grid;place-items:center;padding:25px;position:relative}
+    .tow-icon{font-size:100px;filter:drop-shadow(0 12px 10px #07101c)}
+    .visual-label{position:absolute;bottom:20px;left:20px;right:20px;background:rgba(8,17,29,.7);padding:13px 16px;border-radius:10px;font-weight:800;text-align:center}
+    .trust{max-width:1120px;margin:-25px auto 0;padding:0 24px;position:relative}
+    .trust-inner{background:white;border-radius:14px;box-shadow:0 12px 35px rgba(16,27,43,.1);display:grid;grid-template-columns:repeat(3,1fr);padding:22px}
+    .trust-item{text-align:center;padding:5px 12px;border-right:1px solid #e6eaf0}
+    .trust-item:last-child{border:0}
+    .trust strong{display:block;color:var(--navy);font-size:16px}
+    .trust span{font-size:13px;color:var(--muted)}
+    section{max-width:1120px;margin:auto;padding:76px 24px}
+    .section-head{text-align:center;max-width:650px;margin:0 auto 34px}
+    .section-head h2{font-size:34px;line-height:1.15;margin:9px 0;color:var(--navy)}
+    .section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;padding:25px;border-radius:14px;border:1px solid #e8edf2;box-shadow:0 8px 22px rgba(16,27,43,.04)}
+    .card .ico{width:48px;height:48px;border-radius:12px;background:#fff3d6;display:grid;place-items:center;font-size:24px;margin-bottom:16px}
+    .card h3{margin:0 0 7px;color:var(--navy);font-size:19px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    .band{background:var(--navy);color:white}
+    .band-inner{max-width:1120px;margin:auto;padding:58px 24px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+    .band h2{font-size:30px;line-height:1.15;margin:0 0 8px}
+    .band p{margin:0;color:#cbd5e1}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .contact-box{background:white;border:1px solid #e8edf2;border-radius:14px;padding:26px}
+    .contact-box h3{margin:0 0 12px;color:var(--navy)}
+    .contact-row{padding:12px 0;border-bottom:1px solid #edf0f4}
+    .contact-row:last-child{border:0}
+    .contact-row small{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em;font-weight:800}
+    .contact-row strong{font-size:16px}
+    .note{font-size:12px;color:var(--muted);margin-top:12px}
+    footer{background:#0b1421;color:#cbd5e1;padding:28px 24px;text-align:center;font-size:13px}
+    footer strong{color:white}
+    @media(max-width:760px){.nav{padding:16px;flex-wrap:wrap}.navlinks{width:100%;justify-content:space-between;gap:10px;font-size:12px}.hero-inner{grid-template-columns:1fr;padding:55px 20px}.visual{min-height:220px}.trust-inner{grid-template-columns:1fr;gap:12px}.trust-item{border-right:0;border-bottom:1px solid #e6eaf0;padding:10px}.trust-item:last-child{border:0}.cards{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.band-inner{display:block}.band .btn{margin-top:20px}section{padding:58px 20px}}
+  </style>
+</head>
+<body>
+  <div class="top">24/7 ROADSIDE SUPPORT • HAMMOND, INDIANA</div>
+  <header>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#home">
+        <span class="mark">↗</span>
+        <span>FIRST RESPONSE<small>ROADSIDE RECOVERY LLC</small></span>
+      </a>
+      <div class="navlinks">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="tel:+12193156652">Call 219-315-6652</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero" id="home">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">Here when the road gets tough</div>
+          <h1>Roadside help.<br><span style="color:var(--gold)">When you need it.</span></h1>
+          <p>Need a hand getting back on the road? Contact 24/7 First Response Roadside Recovery LLC for towing and roadside assistance in the Hammond, Indiana area.</p>
+          <div class="actions">
+            <a class="btn" href="tel:+12193156652">Call for Assistance</a>
+            <a class="btn secondary" href="#services">Explore Services</a>
+          </div>
+        </div>
+        <div class="visual" aria-label="Roadside assistance graphic">
+          <div class="tow-icon">🚨🚚</div>
+          <div class="visual-label">24/7 FIRST RESPONSE ROADSIDE RECOVERY</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="trust">
+      <div class="trust-inner">
+        <div class="trust-item"><strong>24/7</strong><span>Roadside support</span></div>
+        <div class="trust-item"><strong>Hammond, Indiana</strong><span>Local business location</span></div>
+        <div class="trust-item"><strong>One call away</strong><span>Speak with the team</span></div>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="section-head">
+        <div class="eyebrow">How we can help</div>
+        <h2>Roadside and vehicle services</h2>
+        <p>Contact the team to ask about the service you need and confirm availability.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="ico">🚚</div><h3>Towing</h3><p>Help moving a vehicle when it cannot safely continue its trip.</p></article>
+        <article class="card"><div class="ico">🛠️</div><h3>Roadside Assistance</h3><p>Get in touch when an unexpected vehicle issue leaves you stuck.</p></article>
+        <article class="card"><div class="ico">🔧</div><h3>Auto Repair</h3><p>Ask about mechanical repair and vehicle diagnostic services.</p></article>
+        <article class="card"><div class="ico">🛞</div><h3>Tire Services</h3><p>Contact the team for tire-related service information.</p></article>
+        <article class="card"><div class="ico">🔍</div><h3>Diagnostics</h3><p>Ask about help identifying vehicle problems.</p></article>
+        <article class="card"><div class="ico">🚗</div><h3>Vehicle Transport</h3><p>Call to discuss vehicle transport needs and availability.</p></article>
+      </div>
+    </section>
+
+    <div class="band" id="about">
+      <div class="band-inner">
+        <div><h2>Need roadside help?</h2><p>Call the team directly to discuss your situation and location.</p></div>
+        <a class="btn" href="tel:+12193156652">219-315-6652</a>
+      </div>
+    </div>
+
+    <section id="contact">
+      <div class="section-head">
+        <div class="eyebrow">Get in touch</div>
+        <h2>Contact First Response</h2>
+        <p>For the quickest response, call the business and confirm service availability.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <h3>Business contact</h3>
+          <div class="contact-row"><small>Phone</small><strong><a href="tel:+12193156652">219-315-6652</a></strong></div>
+          <div class="contact-row"><small>Address</small><strong>6119 Calumet Ave, Unit A<br>Hammond, IN 46320</strong></div>
+          <div class="contact-row"><small>Service area</small><strong>Hammond and Northwest Indiana</strong></div>
+          <p class="note">Please call to confirm current hours, coverage, pricing, and service availability.</p>
+        </div>
+        <div class="contact-box">
+          <h3>More information</h3>
+          <p style="color:var(--muted)">Visit the business's existing website for additional information.</p>
+          <p><a class="btn" href="https://theregiontowing.com/" target="_blank" rel="noopener">Visit Official Website</a></p>
+          <p class="note">Email and direct social-media links have not been added because they have not yet been independently confirmed.</p>
+          <p><a href="https://www.google.com/maps/search/?api=1&query=6119+Calumet+Ave+Unit+A+Hammond+IN+46320" target="_blank" rel="noopener">Open address in Maps ↗</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><strong>24/7 First Response Roadside Recovery LLC</strong><br>Hammond, Indiana • <a href="tel:+12193156652">219-315-6652</a><br><span>Independent website redesign concept. Confirm all business details with the company before publication.</span></footer>
+</body>
+</html>
